@@ -1,30 +1,39 @@
-<div align="center">
+# paper-code-2026-TIM-26-02788
 
-# FSDA
-## Multisensor Fusion With Feature Separation and Dual Alignment for Induction Motor Fault Diagnosis Under Variable‑Speed Conditions
-[![IEEE Xplore](https://img.shields.io/badge/IEEE-TIM‑2026‑0066cc.svg)](https://ieeexplore.ieee.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch‑2.0‑EE4C2C.svg)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License‑MIT‑green.svg)](LICENSE)
+The code for FSDA (Feature Separation and Dual Alignment).
 
-> Official PyTorch implementation for the paper ***Multisensor Fusion With Feature Separation and Dual Alignment for Induction Motor Fault Diagnosis Under Variable‑Speed Conditions***, *IEEE Transactions on Instrumentation and Measurement, 2026*.
+This code takes Task B7 of the BJTU-RAO dataset specified in this paper as a specific example.
 
-</div>
+Due to file size limitations, the complete dataset for Task B7 has been uploaded to Google Drive. If you need to download it, please access the link below:
+
+https://drive.google.com/file/d/10fsv3KNOECtGSux2gAHuHf6UfRj30xAX/view?usp=drive_link
+
+Please unzip the downloaded `BJTU_DATA.zip` file, place the entire extracted `BJTU_DATA` folder under the path `FSDA/DATA`, and then run `main.py` to start model training.
 
 ---
 
-## 📋 Abstract
-> Variable‑speed working conditions bring severe distribution shifts for multi‑sensor monitoring data, which degrades the performance of existing multisensor fusion fault‑diagnosis approaches.
-We propose **FSDA (Feature‑Separation & Dual‑Alignment)** for cross‑domain multisensor fault diagnosis of induction motors:
-1. **Feature Separation Module**: Decompose each sensor embedding into **sensor‑shared features** (common fault semantics across sensors) and **sensor‑private features** (sensor‑unique discriminative information), optimized by CLUB & InfoNCE mutual‑information constraints.
-2. **FCGCL (Fault‑Category‑Guided Contrastive Learning)**: Realize inter‑sensor & intra‑sensor fault semantic alignment on shared representations.
-3. **Dual‑Alignment Mechanism**: Jointly conduct cross‑sensor alignment (GAT for dynamic sensor correlation mining) and cross‑domain alignment (LMMD for local‑&‑global domain discrepancy reduction).
-4. **Adaptive Decision Fusion**: Combine predictions from private‑sensor classifiers and fused‑feature classifier with confidence‑weighted fusion for final diagnosis.
+## 📄 Paper Overview
 
-Extensive cross‑domain transfer tasks are validated on three real‑world motor datasets, including constant‑speed, radial‑load and time‑varying‑speed scenarios. The proposed FSDA achieves average accuracy of **90.46%** over 18 transfer tasks, outperforming existing state‑of‑the‑art multisensor domain‑adaptation methods.
+### Multisensor Fusion With Feature Separation and Dual Alignment for Induction Motor Fault Diagnosis Under Variable-Speed Conditions
 
-## 🧩 Framework Overview
-![FSDA Framework](./fig/framework.png)
+![IEEE TIM](https://img.shields.io/badge/IEEE%20TIM-2026-blue) ![Method](https://img.shields.io/badge/Method-FSDA-orange) ![Dataset](https://img.shields.io/badge/Dataset-BJTU--RAO-green)
 
-> Overall pipeline: Sensor Encoding → Feature Separation → Cross‑sensor Alignment(FCGCL + GAT) → Cross‑domain Alignment(local‑global LMMD) → Adaptive Decision Fusion.
+**Abstract**
 
-## 📁 Repository Structure
+This paper proposes a multisensor fusion framework, termed **FSDA (Feature Separation and Dual Alignment)**, for induction motor fault diagnosis under variable-speed conditions. By explicitly separating sensor-shared and sensor-private features and introducing cross-sensor and cross-domain alignment strategies, FSDA effectively exploits complementary fault information from heterogeneous sensors and improves diagnostic performance across varying operating conditions.
+
+**Main Contributions**
+
+- **Feature Separation:** Disentangles sensor-shared and sensor-private representations to capture common and modality-specific fault information.
+- **Fault Category-Guided Contrastive Learning (FCGCL):** Establishes intersensor and intrasensor semantic alignment to improve intraclass compactness and interclass separability.
+- **Dual Alignment:** Aligns sensor-shared and sensor-private features across domains, while reducing domain discrepancies at both local and global sensor levels.
+- **Decision Fusion:** Integrates predictions from sensor-private classifiers and the sensor-fused classifier to achieve reliable fault diagnosis.
+
+**Publication Information**
+
+- **Journal:** IEEE Transactions on Instrumentation and Measurement
+- **Year:** 2026
+- **DOI:** [10.1109/TIM.2026.3712935](https://doi.org/10.1109/TIM.2026.3712935)
+
+If you find this work useful, please consider citing our paper.
+
