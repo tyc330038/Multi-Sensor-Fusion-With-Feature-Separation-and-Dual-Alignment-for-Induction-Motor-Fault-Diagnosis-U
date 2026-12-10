@@ -36,8 +36,6 @@ This paper proposes a multisensor fusion framework, termed **FSDA (Feature Separ
 - **Year:** 2026
 - **DOI:** [10.1109/TIM.2026.3712935](https://doi.org/10.1109/TIM.2026.3712935)
 
-If you find this work useful, please consider citing our paper.
-
 ---
 
 ## 📝 Citation
