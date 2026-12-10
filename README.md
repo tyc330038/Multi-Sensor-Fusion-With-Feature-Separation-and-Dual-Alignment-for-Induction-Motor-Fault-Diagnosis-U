@@ -37,3 +37,30 @@ This paper proposes a multisensor fusion framework, termed **FSDA (Feature Separ
 
 If you find this work useful, please consider citing our paper.
 
+---
+
+## 📝 Citation
+
+If you find our work or this repository useful in your research,
+please consider citing the following paper:
+
+Y. Tang, H.-S. Zhang, H. Liu, and J. Hong, 
+"Multisensor Fusion With Feature Separation and Dual Alignment 
+for Induction Motor Fault Diagnosis Under Variable-Speed Conditions," 
+IEEE Transactions on Instrumentation and Measurement, 
+vol. 75, pp. 1–16, 2026, Art. no. 3519516, 
+doi: 10.1109/TIM.2026.3712935.
+
+**BibTeX**
+
+```bibtex
+@article{Tang2026FSDA,
+  author  = {Tang, Yicong and Zhang, He-Sheng and Liu, Hengzhi and Hong, Jianfeng},
+  title   = {Multisensor Fusion With Feature Separation and Dual Alignment for Induction Motor Fault Diagnosis Under Variable-Speed Conditions},
+  journal = {IEEE Transactions on Instrumentation and Measurement},
+  year    = {2026},
+  volume  = {75},
+  pages   = {1--16},
+  doi     = {10.1109/TIM.2026.3712935}
+}
+```
